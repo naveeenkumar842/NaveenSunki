@@ -70,15 +70,6 @@
   <img src="https://skillicons.dev/icons?i=py,fastapi,postgres,docker,aws&theme=dark" width="300">
 </p>
 
----
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=naveeenkumar842&show_icons=true&theme=radical" width="48%">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=naveeenkumar842&layout=compact&theme=radical" width="48%">
-</p>
-
----
 
 <h3 align="center" style="color:#58A6FF;">"Building AI-powered solutions that make a real impact."</h3>
